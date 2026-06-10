@@ -8,7 +8,7 @@
 
 ## 👋 Hi, I'm Jean / Hola, soy Jean
 
-**Full Stack Developer · Bachiller · 5+ years of experience in Python**  
+**Full Stack Developer · 5+ years of experience in Python**  
 *Desarrollador Full Stack apasionado por los desafíos y la exploración tecnológica*
 
 </div>
